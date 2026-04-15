@@ -12,6 +12,6 @@
   "description": "",
   "dependencies": {
     "mime": "^4.0.4",
-    "minify": "^11.4.1"
+    "minify": "^15.3.1"
   }
 }
